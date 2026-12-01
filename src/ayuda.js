@@ -1,5 +1,4 @@
-// Centro de ayuda: búsqueda y filtro de preguntas, verificador de certificados de RentaFácil y
-// formulario de soporte que abre el correo con el mensaje armado (no hay backend en zelunko.com).
+// Centro de ayuda: búsqueda y filtro de preguntas y formulario de soporte que abre el correo con el mensaje armado (no hay backend en zelunko.com).
 const faq = document.querySelector('[data-help-faq]');
 const items = [...faq.querySelectorAll('.faq-item')];
 const empty = faq.querySelector('[data-help-empty]');
@@ -44,12 +43,6 @@ if (q) {
   input.value = q;
   apply();
 }
-
-document.querySelector('[data-verify-form]').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const code = e.currentTarget.code.value.trim().toUpperCase().replace(/\s+/g, '');
-  if (code) location.href = `https://rentafacil.zelunko.com/verify/${encodeURIComponent(code)}`;
-});
 
 document.querySelector('[data-support-form]').addEventListener('submit', (e) => {
   e.preventDefault();

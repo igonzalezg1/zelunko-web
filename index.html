@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <title>Zelunko · Estudio de producto digital en México | Inkify y RentaFácil</title>
+    <title>Zelunko · Estudio de producto digital en México | MyColumn</title>
     <meta
       name="description"
-      content="Zelunko es un estudio de producto digital mexicano. Diseñamos, construimos y operamos software web y móvil: Inkify, la agenda para tatuadores, y RentaFácil, el cobro de rentas con historial verificable."
+      content="Zelunko es un estudio de producto digital mexicano. Diseñamos, construimos y operamos software web y móvil: MyColumn, el sistema para clínicas de quiropráctica, y pronto un sistema para ópticas."
     />
     <link rel="canonical" href="https://zelunko.com/" />
     <link rel="alternate" hreflang="es-MX" href="https://zelunko.com/" />
@@ -24,7 +24,7 @@
     <meta property="og:title" content="Zelunko · Software que hace fácil lo importante" />
     <meta
       property="og:description"
-      content="Estudio de producto digital hecho en México. Creadores de Inkify y RentaFácil: plataformas web, iOS y Android con pagos integrados."
+      content="Estudio de producto digital hecho en México. Creadores de MyColumn: plataformas web, iOS y Android con pagos integrados."
     />
     <meta property="og:image" content="https://zelunko.com/og.png" />
     <meta property="og:image:width" content="1200" />
@@ -32,7 +32,7 @@
     <meta property="og:image:alt" content="Zelunko, estudio de producto digital hecho en México" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Zelunko · Software que hace fácil lo importante" />
-    <meta name="twitter:description" content="Estudio de producto digital hecho en México. Creadores de Inkify y RentaFácil." />
+    <meta name="twitter:description" content="Estudio de producto digital hecho en México. Creadores de MyColumn, el sistema para clínicas de quiropráctica." />
     <meta name="twitter:image" content="https://zelunko.com/og.png" />
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -58,7 +58,7 @@
             },
             "image": "https://zelunko.com/og.png",
             "slogan": "Software que hace fácil lo importante.",
-            "description": "Estudio de producto digital mexicano que diseña, construye y opera plataformas web y móviles. Creador de Inkify y RentaFácil.",
+            "description": "Estudio de producto digital mexicano que diseña, construye y opera plataformas web y móviles. Creador de MyColumn, el sistema para clínicas de quiropráctica.",
             "email": "hola@zelunko.com",
             "areaServed": { "@type": "Country", "name": "México" },
             "address": { "@type": "PostalAddress", "addressCountry": "MX" },
@@ -69,10 +69,10 @@
               "Aplicaciones móviles iOS y Android",
               "Software como servicio (SaaS)",
               "Pagos en línea en México",
-              "Agenda de citas en línea",
-              "Administración de rentas residenciales"
+              "Software para clínicas de quiropráctica",
+              "Expediente clínico electrónico"
             ],
-            "owns": [{ "@id": "https://inkify.zelunko.com/#app" }, { "@id": "https://rentafacil.zelunko.com/#app" }],
+            "owns": [{ "@id": "https://mycolumn.zelunko.com/#app" }],
             "contactPoint": {
               "@type": "ContactPoint",
               "contactType": "customer support",
@@ -113,53 +113,19 @@
           },
           {
             "@type": "SoftwareApplication",
-            "@id": "https://inkify.zelunko.com/#app",
-            "name": "Inkify",
-            "url": "https://inkify.zelunko.com/",
-            "applicationCategory": "BusinessApplication",
-            "applicationSubCategory": "Agenda de citas para tatuadores y perforadores",
+            "@id": "https://mycolumn.zelunko.com/#app",
+            "name": "MyColumn",
+            "url": "https://mycolumn.zelunko.com/",
+            "applicationCategory": "HealthApplication",
+            "applicationSubCategory": "Sistema para clínicas de quiropráctica",
             "operatingSystem": "Web, iOS, Android",
             "inLanguage": "es-MX",
-            "description": "Agenda de citas y vitrina para tatuadores y perforadores en México: portafolio, reseñas, búsqueda por cercanía, reservas y pagos en línea.",
+            "description": "Sistema para clínicas de quiropráctica en México: expediente del paciente, agenda, consulta con nota SOAP, columna 3D, análisis postural a partir de una foto y reporte de progreso.",
             "publisher": { "@id": "https://zelunko.com/#org" },
             "offers": [
-              {
-                "@type": "Offer",
-                "name": "Inkify Esencial (mensual)",
-                "price": "249",
-                "priceCurrency": "MXN",
-                "category": "subscription"
-              },
-              {
-                "@type": "Offer",
-                "name": "Inkify Pro (mensual)",
-                "price": "449",
-                "priceCurrency": "MXN",
-                "category": "subscription"
-              }
-            ]
-          },
-          {
-            "@type": "SoftwareApplication",
-            "@id": "https://rentafacil.zelunko.com/#app",
-            "name": "RentaFácil",
-            "url": "https://rentafacil.zelunko.com/",
-            "applicationCategory": "FinanceApplication",
-            "applicationSubCategory": "Cobro y administración de rentas residenciales",
-            "operatingSystem": "Web, iOS, Android",
-            "inLanguage": "es-MX",
-            "description": "Plataforma para cobrar y pagar la renta en México con tarjeta o SPEI, sin comisiones para el inquilino, y con certificados verificables de historial de renta.",
-            "publisher": { "@id": "https://zelunko.com/#org" },
-            "offers": [
-              { "@type": "Offer", "name": "RentaFácil Básico", "price": "0", "priceCurrency": "MXN" },
-              { "@type": "Offer", "name": "RentaFácil Pro (mensual)", "price": "199", "priceCurrency": "MXN", "category": "subscription" },
-              {
-                "@type": "Offer",
-                "name": "RentaFácil Inmobiliaria (mensual)",
-                "price": "599",
-                "priceCurrency": "MXN",
-                "category": "subscription"
-              }
+              { "@type": "Offer", "name": "MyColumn Básico (mensual)", "price": "299", "priceCurrency": "MXN", "category": "subscription" },
+              { "@type": "Offer", "name": "MyColumn Clínica (mensual)", "price": "599", "priceCurrency": "MXN", "category": "subscription" },
+              { "@type": "Offer", "name": "MyColumn Red (mensual)", "price": "1199", "priceCurrency": "MXN", "category": "subscription" }
             ]
           },
           {
@@ -171,7 +137,7 @@
                 "name": "¿Qué es Zelunko?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Zelunko es un estudio de producto digital mexicano que diseña, construye y opera software web y móvil. Es la empresa detrás de Inkify, la agenda en línea para tatuadores y perforadores, y de RentaFácil, la plataforma para cobrar y pagar la renta con historial verificable."
+                  "text": "Zelunko es un estudio de producto digital mexicano que diseña, construye y opera software web y móvil. Es la empresa detrás de MyColumn, el sistema para clínicas de quiropráctica, y prepara un sistema para ópticas."
                 }
               },
               {
@@ -179,7 +145,7 @@
                 "name": "¿Qué productos tiene Zelunko?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Dos productos en operación: Inkify (inkify.zelunko.com), con planes para artistas desde $249 MXN al mes, y RentaFácil (rentafacil.zelunko.com), con un plan Básico gratuito para propietarios y planes Pro de $199 e Inmobiliaria de $599 MXN al mes. Ambos tienen versión web y apps para iOS y Android."
+                  "text": "MyColumn (mycolumn.zelunko.com), el sistema para clínicas de quiropráctica: 14 días de prueba sin tarjeta y planes Básico de $299, Clínica de $599 y Red de $1,199 MXN al mes. Tiene versión web y app para iOS y Android. El siguiente producto, un sistema para ópticas, está en desarrollo."
                 }
               },
               {
@@ -203,7 +169,7 @@
                 "name": "¿Cómo se cobran los pagos en los productos de Zelunko?",
                 "acceptedAnswer": {
                   "@type": "Answer",
-                  "text": "Los cobros se procesan con Conekta, una pasarela de pagos mexicana. El precio de cada plan ya incluye la comisión de procesamiento: no hay cargos ocultos. En RentaFácil el inquilino nunca paga comisión por pagar su renta."
+                  "text": "Los cobros se procesan con Conekta, una pasarela de pagos mexicana. El precio de cada plan ya incluye el IVA y la comisión de procesamiento: no hay cargos ocultos."
                 }
               },
               {
@@ -232,6 +198,9 @@
         </symbol>
         <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
           <rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+        </symbol>
+        <symbol id="i-glasses" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="6" cy="15" r="4" /><circle cx="18" cy="15" r="4" /><path d="M14 15a2 2 0 0 0-4 0" /><path d="M2.5 13 5 7c.7-1.3 1.4-2 3-2" /><path d="M21.5 13 19 7c-.7-1.3-1.5-2-3-2" />
         </symbol>
         <symbol id="z-mark" viewBox="-2 -2 278 230">
           <path fill="#03DAC0" stroke="#03DAC0" stroke-width="3" stroke-linejoin="round" d="M52 2H248a26 26 0 0 1 24 38L172 154H116L202 56H4Z" />
@@ -270,8 +239,8 @@
               <p class="overline">Estudio de producto digital · México</p>
               <h1 id="hero-title">Software que hace <span class="accent-word">fácil</span> lo importante.</h1>
               <p class="hero-lead">
-                Somos Zelunko. Diseñamos, construimos y operamos plataformas que la gente usa todos los días: agendar un tatuaje, pagar la
-                renta, cobrar sin perseguir a nadie.
+                Somos Zelunko. Diseñamos, construimos y operamos plataformas que la gente usa todos los días: llevar el expediente de
+                una clínica, agendar a un paciente, cobrar sin perseguir a nadie.
               </p>
               <div class="hero-actions">
                 <a class="btn" href="#productos">Conoce los productos <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
@@ -284,7 +253,7 @@
             </div>
           </div>
           <ul class="hero-facts" data-stagger>
-            <li data-reveal><span class="fact-value" data-count="2">2</span><span class="fact-label">productos propios en operación</span></li>
+            <li data-reveal><span class="fact-value" data-count="2">2</span><span class="fact-label">productos propios: uno en operación y otro en camino</span></li>
             <li data-reveal><span class="fact-value" data-count="3">3</span><span class="fact-label">plataformas por producto: web, iOS y Android</span></li>
             <li data-reveal><span class="fact-value">$0</span><span class="fact-label">en cargos ocultos: la comisión va en el precio</span></li>
             <li data-reveal><span class="fact-value" data-count="100" data-suffix="%">100%</span><span class="fact-label">diseñado, desarrollado y operado en México</span></li>
@@ -303,8 +272,8 @@
           <div class="about-body" data-reveal>
             <p>
               <strong>Zelunko es un estudio de producto digital mexicano</strong> que diseña, desarrolla y opera software web y móvil. Nuestros
-              productos resuelven problemas cotidianos de negocios pequeños y personas: la agenda de un estudio de tatuajes y el cobro mensual
-              de una renta.
+              productos resuelven problemas cotidianos de negocios pequeños: el expediente y la agenda de una clínica de quiropráctica y,
+              muy pronto, el día a día de una óptica.
             </p>
             <p>
               Cada producto tiene su propia marca, pero todos comparten la misma base: un sistema de diseño, una plataforma de pagos con
@@ -328,7 +297,7 @@
                 </li>
                 <li data-story-step>
                   <h3>Lo que creamos encima</h3>
-                  <p>Productos con marca propia, como Inkify y RentaFácil, que resuelven un problema concreto de punta a punta.</p>
+                  <p>Productos con marca propia, como MyColumn, que resuelven un problema concreto de punta a punta.</p>
                 </li>
                 <li data-story-step>
                   <h3>Una sola pieza</h3>
@@ -348,63 +317,53 @@
         <div class="wrap">
           <div class="section-head" data-reveal>
             <p class="overline">Productos</p>
-            <h2 id="products-title" class="section-title">Dos productos, un mismo estándar.</h2>
+            <h2 id="products-title" class="section-title">Uno en operación, otro en camino.</h2>
             <p class="section-lead">Cada uno resuelve un problema concreto de principio a fin: en el teléfono, en la computadora y con pagos reales.</p>
           </div>
 
           <div class="products-list">
-            <article class="product product-inkify" data-reveal aria-labelledby="inkify-title">
+            <article class="product product-mc" data-reveal aria-labelledby="mc-title">
               <div class="product-copy">
-                <span class="product-tag"><span class="logo-tile" aria-hidden="true">I</span>Inkify</span>
-                <h3 id="inkify-title">Agenda y vitrina para tatuadores y perforadores.</h3>
+                <span class="product-tag"><span class="logo-tile" aria-hidden="true">M</span>MyColumn</span>
+                <h3 id="mc-title">El sistema para clínicas de quiropráctica.</h3>
                 <p>
-                  Los clientes encuentran artistas cerca, ven sus diseños y reseñas y reservan un horario. El artista lleva su agenda, su
-                  portafolio y sus cobros desde un solo lugar.
+                  Pacientes, agenda, nota SOAP, columna 3D y análisis postural en un solo lugar. El equipo de la clínica entra desde la
+                  computadora del consultorio o desde el teléfono, con la misma cuenta.
                 </p>
                 <ul class="feature-list">
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Reservas en línea con horarios reales</li>
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Portafolio de diseños y reseñas</li>
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Búsqueda de artistas por cercanía</li>
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Mensajes, recordatorios y pagos</li>
+                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Expediente clínico y agenda por día</li>
+                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Consulta con nota SOAP y columna 3D</li>
+                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Análisis postural a partir de una foto</li>
+                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Progreso y re-evaluaciones de cada paciente</li>
                 </ul>
                 <div class="product-meta">
-                  <a class="btn" href="https://inkify.zelunko.com/" rel="noopener">Visitar Inkify <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
-                  <p class="price-from">Planes para artistas desde<strong>$249 MXN al mes</strong></p>
+                  <a class="btn" href="https://mycolumn.zelunko.com/" rel="noopener">Visitar MyColumn <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
+                  <p class="price-from">14 días de prueba, sin tarjeta<strong>Desde $299 MXN al mes</strong></p>
                 </div>
                 <p class="platforms">Disponible en web, iOS y Android</p>
               </div>
               <figure class="product-shot" style="margin: 0">
                 <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-                <img src="/img/inkify.webp" alt="Página de inicio de Inkify" width="1440" height="900" loading="lazy" decoding="async" />
+                <img src="/img/mycolumn.webp" alt="Página de inicio de MyColumn" width="1440" height="900" loading="lazy" decoding="async" />
               </figure>
-              <img class="product-piece" src="/img/3d/inkify-machine.webp" alt="" width="669" height="800" loading="lazy" data-parallax />
+              <img class="product-piece" src="/img/3d/mycolumn-columna.webp" alt="" width="483" height="760" loading="lazy" data-parallax />
             </article>
 
-            <article class="product product-rf" data-reveal aria-labelledby="rf-title">
+            <article class="product product-soon" data-reveal aria-labelledby="optics-title">
               <div class="product-copy">
-                <span class="product-tag"><span class="logo-tile" aria-hidden="true">R</span>RentaFácil</span>
-                <h3 id="rf-title">Cobro de rentas con historial verificable.</h3>
+                <span class="product-tag">
+                  <span class="logo-tile" aria-hidden="true"><svg><use href="#i-glasses" /></svg></span>Ópticas
+                  <span class="soon-badge">Próximamente</span>
+                </span>
+                <h3 id="optics-title">Un sistema para ópticas, en camino.</h3>
                 <p>
-                  El propietario vincula a su inquilino con un código. El inquilino paga con tarjeta o SPEI sin comisión, y cada pago puntual
-                  se convierte en un certificado que cualquier arrendador puede verificar.
+                  Es el siguiente producto de Zelunko y nace sobre la misma base que MyColumn. Si tienes una óptica y quieres probarlo antes
+                  que nadie, escríbenos.
                 </p>
-                <ul class="feature-list">
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Pago con tarjeta o SPEI</li>
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Cero comisiones para el inquilino</li>
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Certificado verificable de renta</li>
-                  <li><svg aria-hidden="true"><use href="#i-check" /></svg>Catálogo público de propiedades</li>
-                </ul>
-                <div class="product-meta">
-                  <a class="btn" href="https://rentafacil.zelunko.com/" rel="noopener">Visitar RentaFácil <svg aria-hidden="true"><use href="#i-arrow" /></svg></a>
-                  <p class="price-from">Para propietarios<strong>Gratis con 1 propiedad</strong></p>
-                </div>
-                <p class="platforms">Disponible en web, iOS y Android</p>
               </div>
-              <figure class="product-shot" style="margin: 0">
-                <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
-                <img src="/img/rentafacil.webp" alt="Página de inicio de RentaFácil" width="1440" height="900" loading="lazy" decoding="async" />
-              </figure>
-              <img class="product-piece product-piece-wide" src="/img/3d/rentafacil-house.webp" alt="" width="929" height="800" loading="lazy" data-parallax />
+              <a class="btn btn-dark" href="mailto:hola@zelunko.com?subject=Quiero%20probar%20el%20sistema%20para%20%C3%B3pticas">
+                Quiero enterarme <svg aria-hidden="true"><use href="#i-arrow" /></svg>
+              </a>
             </article>
           </div>
         </div>
@@ -532,16 +491,15 @@
               <summary>¿Qué es Zelunko?</summary>
               <p>
                 Zelunko es un estudio de producto digital mexicano que diseña, construye y opera software web y móvil. Es la empresa detrás de
-                Inkify, la agenda en línea para tatuadores y perforadores, y de RentaFácil, la plataforma para cobrar y pagar la renta con
-                historial verificable.
+                MyColumn, el sistema para clínicas de quiropráctica, y prepara un sistema para ópticas.
               </p>
             </details>
             <details class="faq-item">
               <summary>¿Qué productos tiene Zelunko?</summary>
               <p>
-                Dos productos en operación: Inkify (inkify.zelunko.com), con planes para artistas desde $249 MXN al mes, y RentaFácil
-                (rentafacil.zelunko.com), con un plan Básico gratuito para propietarios y planes Pro de $199 e Inmobiliaria de $599 MXN al
-                mes. Ambos tienen versión web y apps para iOS y Android.
+                MyColumn (mycolumn.zelunko.com), el sistema para clínicas de quiropráctica: 14 días de prueba sin tarjeta y planes Básico de
+                $299, Clínica de $599 y Red de $1,199 MXN al mes. Tiene versión web y app para iOS y Android. El siguiente producto, un sistema
+                para ópticas, está en desarrollo.
               </p>
             </details>
             <details class="faq-item">
@@ -561,8 +519,8 @@
             <details class="faq-item">
               <summary>¿Cómo se cobran los pagos en los productos de Zelunko?</summary>
               <p>
-                Los cobros se procesan con Conekta, una pasarela de pagos mexicana. El precio de cada plan ya incluye la comisión de
-                procesamiento: no hay cargos ocultos. En RentaFácil el inquilino nunca paga comisión por pagar su renta.
+                Los cobros se procesan con Conekta, una pasarela de pagos mexicana. El precio de cada plan ya incluye el IVA y la
+                comisión de procesamiento: no hay cargos ocultos.
               </p>
             </details>
             <details class="faq-item">
@@ -602,8 +560,8 @@
           <nav aria-label="Productos">
             <h2>Productos</h2>
             <ul>
-              <li><a href="https://inkify.zelunko.com/" rel="noopener">Inkify</a></li>
-              <li><a href="https://rentafacil.zelunko.com/" rel="noopener">RentaFácil</a></li>
+              <li><a href="https://mycolumn.zelunko.com/" rel="noopener">MyColumn</a></li>
+              <li><a href="#productos">Sistema para ópticas · próximamente</a></li>
             </ul>
           </nav>
           <nav aria-label="Empresa">
@@ -624,7 +582,7 @@
         </div>
         <div class="footer-bottom">
           <p>© <span data-year>2026</span> Zelunko. Hecho en México.</p>
-          <p>Inkify y RentaFácil son productos de Zelunko.</p>
+          <p>MyColumn es un producto de Zelunko.</p>
         </div>
       </div>
     </footer>
