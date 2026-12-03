@@ -1,6 +1,6 @@
 # Zelunko — información completa
 
-Zelunko es un estudio de producto digital mexicano. Diseña, desarrolla y opera software web y móvil, y es la empresa dueña de MyColumn, el sistema para clínicas de quiropráctica; su siguiente producto, un sistema para ópticas, está en desarrollo. Cada producto tiene su propia marca y vive en un subdominio de zelunko.com; comparten un sistema de diseño, una plataforma de pagos con Conekta y una infraestructura con HTTPS.
+Zelunko es un estudio de producto digital mexicano. Diseña, desarrolla y opera software web y móvil, y es la empresa dueña de MyColumn, el sistema para clínicas de quiropráctica, y de Nítido, el sistema para ópticas. Cada producto tiene su propia marca y vive en un subdominio de zelunko.com; comparten un sistema de diseño, una plataforma de pagos con Conekta y una infraestructura con HTTPS.
 
 Lema: "Software que hace fácil lo importante."
 Contacto: hola@zelunko.com
@@ -20,9 +20,18 @@ Precios (por clínica, no por paciente; IVA incluido; el pago anual equivale a 1
 - Red: $1,199 MXN al mes o $11,990 MXN al año. Cuentas ilimitadas.
 - Pacientes y consultas ilimitados en todos los planes.
 
-## Sistema para ópticas (en desarrollo)
+## Nítido (https://nitido.zelunko.com/)
 
-Es el siguiente producto de Zelunko. Todavía no tiene fecha de lanzamiento; quien tenga una óptica y quiera probarlo puede escribir a hola@zelunko.com.
+Qué es: sistema para ópticas en México, con un portal público para que la gente encuentre su óptica y aparte sus lentes.
+Para la óptica: pacientes y expediente con sus graduaciones, examen de la vista, agenda, punto de venta, órdenes de laboratorio, inventario, seguimiento de clientes, caja, sucursales con permisos por rol y reportes.
+Para el público: busca ópticas por estado y ciudad, ve armazones, lentes de sol, lentes de contacto y accesorios con precio y existencia por sucursal, y los aparta con su cuenta (correo verificado). Cada apartado tiene chat con la óptica y cita para recoger. No hay pago en línea: se paga en la óptica.
+Cómo se conectan: lo que se publica en el portal sale del inventario de la óptica, y un apartado llega al mismo punto de venta.
+Plataformas: web y app para iOS y Android, con la misma cuenta.
+Precios (por óptica; IVA incluido; el pago anual equivale a 10 meses; para el público es gratis):
+- Prueba: 14 días del plan Básico, sin tarjeta.
+- Básico: $499 MXN al mes o $4,990 MXN al año. Hasta 4 cuentas.
+- Óptica: $899 MXN al mes o $8,990 MXN al año. Hasta 12 cuentas.
+- Cadena: $1,799 MXN al mes o $17,990 MXN al año. Cuentas ilimitadas.
 
 ## Servicios de Zelunko para empresas
 
