@@ -14,7 +14,7 @@ Cómo se empieza: 1) el responsable se registra con su correo y crea su clínica
 Análisis postural: es una estimación por visión computacional que apoya la valoración clínica; no es un diagnóstico.
 Plataformas: web y app para iOS y Android, con la misma cuenta.
 Precios (por clínica, no por paciente; IVA incluido; el pago anual equivale a 10 meses):
-- Prueba: 14 días del plan Básico, sin tarjeta. Al terminar, los datos se conservan en solo lectura hasta elegir un plan.
+- Prueba: 7 días del plan Básico, sin tarjeta. Al terminar, los datos se conservan en solo lectura hasta elegir un plan.
 - Básico: $299 MXN al mes o $2,990 MXN al año. Hasta 5 cuentas ligadas.
 - Clínica: $599 MXN al mes o $5,990 MXN al año. Hasta 15 cuentas ligadas.
 - Red: $1,199 MXN al mes o $11,990 MXN al año. Cuentas ilimitadas.
@@ -28,7 +28,7 @@ Para el público: busca ópticas por estado y ciudad, ve armazones, lentes de so
 Cómo se conectan: lo que se publica en el portal sale del inventario de la óptica, y un apartado llega al mismo punto de venta.
 Plataformas: web y app para iOS y Android, con la misma cuenta.
 Precios (por óptica; IVA incluido; el pago anual equivale a 10 meses; para el público es gratis):
-- Prueba: 14 días del plan Básico, sin tarjeta.
+- Prueba: 7 días del plan Básico, sin tarjeta.
 - Básico: $499 MXN al mes o $4,990 MXN al año. Hasta 4 cuentas.
 - Óptica: $899 MXN al mes o $8,990 MXN al año. Hasta 12 cuentas.
 - Cadena: $1,799 MXN al mes o $17,990 MXN al año. Cuentas ilimitadas.
