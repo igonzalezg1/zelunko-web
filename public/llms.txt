@@ -1,6 +1,6 @@
 # Zelunko
 
-> Zelunko es un estudio de producto digital mexicano que diseña, construye y opera software web y móvil. Es la empresa detrás de MyColumn (sistema para clínicas de quiropráctica) y de Nítido (sistema para ópticas con portal para apartar lentes). Sitio: https://zelunko.com · Contacto: hola@zelunko.com
+> Zelunko es un estudio de producto digital mexicano que diseña, construye y opera software web y móvil. Es la empresa detrás de MyColumn (sistema para clínicas de quiropráctica) y de Nítido (sistema para ópticas con portal para apartar lentes). Sitio: https://zelunko.com · Contacto: contacto@zelunko.com
 
 Datos clave:
 

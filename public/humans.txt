@@ -1,6 +1,6 @@
 /* EQUIPO */
 Zelunko — estudio de producto digital
-Contacto: hola@zelunko.com
+Contacto: contacto@zelunko.com
 Desde: México
 
 /* SITIO */

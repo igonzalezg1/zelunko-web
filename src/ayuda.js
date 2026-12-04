@@ -49,5 +49,5 @@ document.querySelector('[data-support-form]').addEventListener('submit', (e) => 
   const f = e.currentTarget;
   const subject = `[${f.product.value}] ${f.topic.value}`;
   const body = `${f.message.value.trim()}\n\n—\nEnviado desde el centro de ayuda de zelunko.com`;
-  location.href = `mailto:hola@zelunko.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  location.href = `mailto:contacto@zelunko.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 });

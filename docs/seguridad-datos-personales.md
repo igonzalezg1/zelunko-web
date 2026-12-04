@@ -2,12 +2,11 @@
 
 Aplica a MyColumn y Nítido. Es el documento que pide el Reglamento de la Ley Federal de
 Protección de Datos Personales en Posesión de los Particulares: qué datos hay, quién los toca,
-qué los protege, qué falta y qué se hace si algo sale mal. Lo que está entre corchetes hay que
-llenarlo. Revísalo cada 12 meses y cada vez que cambie el servidor, un proveedor o el tipo de
-datos que se guardan.
+qué los protege, qué falta y qué se hace si algo sale mal. Revísalo cada 12 meses y cada vez que
+cambie el servidor, un proveedor o el tipo de datos que se guardan.
 
-- Responsable del documento: [NOMBRE COMPLETO], quien opera Zelunko.
-- Contacto de privacidad: privacidad@zelunko.com
+- Responsable del documento: Ivan de Jesus Gonzalez Garcia, quien opera Zelunko.
+- Contacto de privacidad: contacto@zelunko.com
 - Última revisión: 4 de diciembre de 2026.
 
 ## 1. Papel de Zelunko
@@ -27,10 +26,10 @@ encargo es la sección 7 de los Términos de MyColumn y la sección 8 de los de 
 | MyColumn | Cuentas: nombre, correo, teléfono, contraseña cifrada, clínica, rol | No | PostgreSQL `mycolumn` |
 | MyColumn | Pacientes: identificación, contacto, contacto de emergencia | No | PostgreSQL `mycolumn` |
 | MyColumn | Historia clínica, motivo de consulta, mapa de dolor, notas de sesión, mediciones posturales, radiografías, consentimiento con firma | Sí | PostgreSQL `mycolumn` |
-| MyColumn | Fotografía para el análisis postural | Sí | No se guarda: el servicio de análisis la procesa y la descarta |
+| MyColumn | Fotografías del análisis postural (original y anotada) y foto del paciente | Sí | PostgreSQL `mycolumn`; el servicio de análisis las procesa y no conserva copia |
 | Nítido | Cuentas de personal y de clientes del portal | No | PostgreSQL `nitido` |
 | Nítido | Pacientes: identificación, contacto, datos fiscales | No | PostgreSQL `nitido` |
-| Nítido | Antecedentes de salud, examen de la vista, graduación, recetas (incluido el archivo de la receta firmada) | Sí | PostgreSQL `nitido` |
+| Nítido | Antecedentes de salud, examen de la vista, graduación, recetas (incluido el archivo de la receta firmada) y firma del aviso de privacidad | Sí | PostgreSQL `nitido` |
 | Nítido | Ventas, apartados, chat del apartado, caja, inventario | No | PostgreSQL `nitido` |
 | Nítido | Imagen de la cámara en el probador virtual | Sí | No sale del dispositivo de la persona |
 | Ambos | Datos de pago de la suscripción | No | En el proveedor de pagos; aquí solo referencia, tipo de tarjeta y últimos 4 dígitos |
@@ -42,7 +41,7 @@ respaldo de la base los incluye.
 
 | Persona o sistema | A qué | Para qué |
 | --- | --- | --- |
-| [NOMBRE], operador | Servidor, base de datos, respaldos, consolas de administración | Operar, dar soporte, corregir fallas |
+| Ivan de Jesus Gonzalez Garcia, operador | Servidor, base de datos, respaldos, consolas de administración | Operar, dar soporte, corregir fallas |
 | Personal de cada clínica u óptica | Solo los datos de su clínica u óptica, según su rol y su sucursal | Atender a sus pacientes |
 | Proveedores de la sección 4 | Lo que pasa por su servicio | Prestar ese servicio |
 
@@ -63,10 +62,9 @@ Es la lista que los Términos prometen entregar a la clínica u óptica que la p
 
 | Proveedor | Servicio | Qué datos ve | País |
 | --- | --- | --- | --- |
-| [PROVEEDOR DEL SERVIDOR] | Alojamiento del servidor, la base y los respaldos | Todos | [PAÍS] |
+| Contabo GmbH | Alojamiento del servidor, la base y los respaldos | Todos | Francia |
 | Brevo | Envío de correo | Nombre, correo y contenido de los correos | Francia (Unión Europea) |
 | Conekta | Cobro de suscripciones | Datos de pago de quien contrata | México |
-| [PROVEEDOR DE DNS O CDN, si hay] | Resolución del dominio | Direcciones IP | [PAÍS] |
 
 Antes de agregar un proveedor que toque datos de pacientes: revisar sus términos de tratamiento
 de datos, agregarlo aquí y, si cambia de forma importante, avisar a las clínicas y ópticas.
@@ -89,6 +87,10 @@ Técnicas:
 - Respaldo diario de cada base con `pg_dump`; se conservan 7 días.
 - Dos instancias del API por producto.
 - Identificadores sellados en las direcciones de la web.
+- La copia de datos se descarga con un enlace que vence en 2 minutos y solo lo obtiene quien
+  administra la cuenta.
+- El consentimiento del paciente se guarda con su firma, el texto que aceptó, la fecha y quién
+  del personal la recabó.
 
 Administrativas:
 
@@ -99,7 +101,7 @@ Administrativas:
 
 Físicas:
 
-- Las del centro de datos de [PROVEEDOR DEL SERVIDOR].
+- Las del centro de datos de Contabo GmbH.
 - Las del equipo del operador (sección 3).
 
 ## 6. Riesgos y brechas pendientes
@@ -108,15 +110,14 @@ Ordenados por lo que más reduce el riesgo.
 
 | Brecha | Riesgo | Qué hacer | Fecha objetivo |
 | --- | --- | --- | --- |
-| Los respaldos se guardan en el mismo servidor que la base | Si se pierde o se compromete el servidor, se pierden base y respaldos juntos | Copiar el respaldo diario, cifrado, a un almacenamiento en otro proveedor o región | [FECHA] |
-| Los respaldos no están cifrados | Quien obtenga el archivo lee todos los expedientes | Cifrarlos al crearlos (por ejemplo con `age` o `gpg`) y guardar la llave fuera del servidor | [FECHA] |
-| Solo hay 7 días de respaldos | Un daño que se descubre tarde ya no tiene respaldo sano | Conservar además copias semanales y mensuales | [FECHA] |
-| Nunca se ha probado restaurar un respaldo | Un respaldo que no restaura no sirve | Restaurar uno en una base temporal cada 3 meses y anotarlo en la bitácora | [FECHA] |
-| No hay registro de quién consultó cada expediente | No se puede reconstruir un acceso indebido | Agregar una bitácora de accesos a expedientes en el API | [FECHA] |
-| No se sabe si el disco del servidor está cifrado | Datos legibles si alguien obtiene el disco | Confirmarlo con el proveedor; si no, valorar cifrado de volumen | [FECHA] |
-| Las cuentas no tienen verificación en dos pasos | Una contraseña robada abre los expedientes de una clínica | Ofrecerla al menos a quien administra la clínica y al administrador de la plataforma | [FECHA] |
-| El acceso al servidor depende de una sola persona | Si no está disponible, nadie atiende un incidente | Dejar en sobre cerrado o gestor de contraseñas un acceso de emergencia para una persona de confianza | [FECHA] |
-| No existe exportación de datos dentro del sistema | La copia que prometen los Términos se arma a mano | Mientras tanto, seguir la sección 9; después, construir la exportación | [FECHA] |
+| Los respaldos se guardan en el mismo servidor que la base | Si se pierde o se compromete el servidor, se pierden base y respaldos juntos | Copiar el respaldo diario, cifrado, a un almacenamiento en otro proveedor o región | 01/01/2027 |
+| Los respaldos no están cifrados | Quien obtenga el archivo lee todos los expedientes | Cifrarlos al crearlos (por ejemplo con `age` o `gpg`) y guardar la llave fuera del servidor | Por definir |
+| Solo hay 7 días de respaldos | Un daño que se descubre tarde ya no tiene respaldo sano | Conservar además copias semanales y mensuales | Por definir |
+| Nunca se ha probado restaurar un respaldo | Un respaldo que no restaura no sirve | Restaurar uno en una base temporal cada 3 meses y anotarlo en la bitácora | Por definir |
+| No hay registro de quién consultó cada expediente | No se puede reconstruir un acceso indebido | Agregar una bitácora de accesos a expedientes en el API | Por definir |
+| No se sabe si el disco del servidor está cifrado | Datos legibles si alguien obtiene el disco | Confirmarlo con el proveedor; si no, valorar cifrado de volumen | Por definir |
+| Las cuentas no tienen verificación en dos pasos | Una contraseña robada abre los expedientes de una clínica | Ofrecerla al menos a quien administra la clínica y al administrador de la plataforma | 01/01/2027 |
+| El acceso al servidor depende de una sola persona | Si no está disponible, nadie atiende un incidente | Dejar en sobre cerrado o gestor de contraseñas un acceso de emergencia para una persona de confianza | 01/01/2027 |
 
 ## 7. Plan de respuesta a una vulneración
 
@@ -143,7 +144,7 @@ Plantilla del aviso:
 >
 > El [FECHA] detectamos [QUÉ PASÓ, en una o dos frases]. Afectó [QUÉ DATOS] de [QUIÉNES].
 > En cuanto lo supimos [QUÉ SE HIZO]. Te recomendamos [ACCIONES: cambiar contraseña, avisar a
-> tus pacientes, etc.]. Si tienes dudas escribe a privacidad@zelunko.com.
+> tus pacientes, etc.]. Si tienes dudas escribe a contacto@zelunko.com.
 
 ## 8. Bitácora
 
@@ -161,10 +162,11 @@ y hacerlo efectivo en los 15 siguientes. Pedir identificación antes de entregar
 **Solicitud de un paciente de una clínica u óptica** (Zelunko es encargado): no resolverla.
 Reenviarla a la clínica u óptica el mismo día hábil y ayudarle con lo que el sistema permita.
 
-**Copia de datos al terminar** (los Términos dan 30 días naturales): confirmar que quien la pide
-administra la cuenta, sacar de la base los datos de esa clínica u óptica en CSV o JSON y los
-archivos aparte, entregarlos en un archivo comprimido con contraseña y mandar la contraseña por
-otro canal.
+**Copia de datos:** quien administra la clínica u óptica la descarga solo desde su cuenta
+(«Copia de tus datos»), también en modo de solo lectura. Es un ZIP con un CSV por tabla, los
+archivos y las firmas. Si no puede entrar y la pide por correo (los Términos dan 30 días
+naturales): confirmar que administra la cuenta, generarla, entregarla en un archivo comprimido
+con contraseña y mandar la contraseña por otro canal. Cada descarga queda en el log del API.
 
 **Eliminación** (no antes de 90 días naturales de terminada la suscripción, con aviso 30 días
 antes, o antes si la clínica u óptica lo pide por escrito): borrar los datos de esa cuenta en la

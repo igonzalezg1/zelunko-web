@@ -3,7 +3,7 @@
 Zelunko es un estudio de producto digital mexicano. Diseña, desarrolla y opera software web y móvil, y es la empresa dueña de MyColumn, el sistema para clínicas de quiropráctica, y de Nítido, el sistema para ópticas. Cada producto tiene su propia marca y vive en un subdominio de zelunko.com; comparten un sistema de diseño, una plataforma de pagos con Conekta y una infraestructura con HTTPS.
 
 Lema: "Software que hace fácil lo importante."
-Contacto: hola@zelunko.com
+Contacto: contacto@zelunko.com
 País: México. Trabaja de forma remota con clientes de todo el país.
 
 ## MyColumn (https://mycolumn.zelunko.com/)
