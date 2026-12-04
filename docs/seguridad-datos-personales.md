@@ -168,6 +168,11 @@ archivos y las firmas. Si no puede entrar y la pide por correo (los Términos da
 naturales): confirmar que administra la cuenta, generarla, entregarla en un archivo comprimido
 con contraseña y mandar la contraseña por otro canal. Cada descarga queda en el log del API.
 
+**Cuenta eliminada desde el sistema:** cualquier usuario puede eliminar su cuenta con su
+contraseña. Si era la única persona que administraba la clínica u óptica, esta queda cerrada
+(`closedAt`), llega un correo al administrador de la plataforma y hay 30 días naturales para borrar
+sus datos de la base. Anotar en la bitácora.
+
 **Eliminación** (no antes de 90 días naturales de terminada la suscripción, con aviso 30 días
 antes, o antes si la clínica u óptica lo pide por escrito): borrar los datos de esa cuenta en la
 base y dejar que los respaldos venzan por su ciclo. Anotar en la bitácora.
